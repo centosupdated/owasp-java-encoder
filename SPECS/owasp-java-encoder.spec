@@ -1,6 +1,6 @@
 Name:		owasp-java-encoder
 Version:	1.2.2
-Release:	3%{?dist}
+Release:	2%{?dist}
 Summary:	Collection of high-performance low-overhead contextual encoders
 
 License:	BSD
@@ -12,7 +12,6 @@ Source0:	https://github.com/OWASP/owasp-java-encoder/archive/v%{version}.tar.gz
 Patch0:		0_manifest.patch
 
 BuildArch:	noarch
-ExclusiveArch: x86_64
 
 BuildRequires:	maven-local
 BuildRequires:	mvn(org.apache.maven.plugins:maven-source-plugin)
@@ -64,9 +63,6 @@ jar ufm %{_builddir}/%{name}-%{version}/core/target/encoder-%{version}.jar %{_bu
 %license LICENSE
 
 %changelog
-* Thu Mar 04 2021 Alex Macdonald <almacdon@redhat.com> - 1.2.2-3
-- Add ExclusiveArch: x86_64
-
 * Tue May 28 2019 Jie Kang <jkang@redhat.com> -1.2.2-2
 - Remove unnecessary javadoc plugin for Fedora builds
 
